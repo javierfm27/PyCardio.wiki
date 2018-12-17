@@ -12,3 +12,8 @@ PyCardio is a python module to perform Cardiac Signals Analysis,namely:
   * **Atrial Fibrillation** analysis: both in ECG and intracavitary electrograms.
   * **Ventricular Fibrillation** Analysis
   * **Arrhythmia** analysis on 24 holter
+That package is divided in the next modules: 
++ ECG [[Link Text|ECG]]
++ HRT
++ HRV
++ ReadHolter
