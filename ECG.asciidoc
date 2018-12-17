@@ -1,0 +1,3 @@
+# ECG Module
+In that module we have obtain a ECG analysis (RR-interval time series extraction, ECG complete delineation,QRS detection). The functions of that module are:
+
